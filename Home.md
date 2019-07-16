@@ -1,9 +1,9 @@
 Welcome to the Revit-Schedule-CSV-Parser wiki!
 
-TODO:
+#TODO:
 
-Add to README.md:
-
+## 1. Add to README.md:
+```
 ## Example
 [FINISH DOOR SCHEDULE EXAMPLE]
 
@@ -19,4 +19,4 @@ Add to README.md:
 
 ## License
 [finish]
-
+```
